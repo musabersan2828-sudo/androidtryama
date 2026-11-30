@@ -64,6 +64,7 @@ def warn():
 def page(title, desc, path, body, depth, extra=''):
     pre = '../' * depth
     canon = f'<link rel="canonical" href="{base}{path}">' if base else ''
+    if S.get('google_dogrulama'): canon += '<meta name="google-site-verification" content="' + S['google_dogrulama'] + '">'
     chat = S.get('telegram_sohbet') or S['telegram']
     items = [('Ana sayfa', pre or './')]
     if chat: items.append(('💬 Yorum yap (Telegram sohbet)', chat))
