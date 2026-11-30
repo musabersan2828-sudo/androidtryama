@@ -1,0 +1,22 @@
+MUSAB CEVIRI SITESI
+
+YENI OYUN EKLEMEK
+1) oyunlar.json dosyasini ac, bir oyun blogunu kopyala, bilgileri degistir.
+2) Bilgisayarda:  python olustur.py   (sayfalar yeniden uretilir)
+3) Tum klasoru siteye yukle (GitHub Pages / Netlify / Cloudflare Pages).
+Python yoksa: oyunun bilgilerini bana yaz, ben yeniden uretip zip gondereyim.
+
+SITE ADINI DEGISTIRMEK
+site.json icinde "ad" (site adi) ve "yapimci" (Musab Ceviri) alanlarini degistir, olustur.py calistir.
+
+LINKLER
+site.json icine telegram, discord, youtube linklerini yaz. Bos birakilan buton gorunmez.
+oyunlar.json icinde "indirme" alanina Telegram post linkini yaz. Bos ise "yakinda" yazar.
+
+GOOGLE'DA GORUNMEK
+1) site.json "alan_adi" alanina adresini yaz (ornek: musabceviri.com). Tekrar olustur.py calistir.
+2) search.google.com/search-console -> siteyi ekle -> sitemap.xml adresini gonder.
+
+RESIM EKLEMEK
+img/ klasorune resmi koy (ornek: img/bendy.jpg).
+oyunlar.json icinde: "kapak": "img/bendy.jpg"  ve  "ekran": ["img/bendy1.jpg","img/bendy2.jpg"]
