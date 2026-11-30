@@ -1,319 +1,322 @@
 [
-  {
-    "slug": "bendy-lone-wolf-turkce-yama",
-    "ad": "Bendy and the Dark Revival: Lone Wolf",
-    "platform": "Android",
-    "surum": "v5",
-    "ozet": "Menüler, seçenekler, öğreticiler, başarımlar, ses kayıtları, krediler ve 11 ara sahne Türkçe.",
-    "kapsam": [
-      "Tüm menüler ve seçenekler",
-      "Öğreticiler, başarımlar ve ses kayıtları",
-      "Krediler (Musab Çeviri eklendi)",
-      "11 ara sahnenin altyazısı videonun içinde Türkçe"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "Türkçe karakter desteği olmayan yazılarda ASCII harfler kullanıldı.",
-    "indirme": "",
-    "video": "",
-    "ekran": [
-      "img/bendy-1.jpg",
-      "img/bendy-2.jpg",
-      "img/bendy-3.jpg"
-    ],
-    "kapak": "img/bendy-kapak.jpg",
-    "tarih": "2026-11-30",
-    "populer": 90,
-    "tur": "a",
-    "boyut": "1,2 GB"
-  },
-  {
-    "slug": "poppy-playtime-chapter-4-turkce-yama",
-    "ad": "Poppy Playtime: Chapter 4",
-    "platform": "Android",
-    "surum": "v5",
-    "ozet": "Türkçe çeviri ve dublaj.",
-    "kapsam": [
-      "Türkçe çeviri ve dublaj",
-      "Krediler: Türkçe Çeviri ve Dublaj: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "tarih": "2026-11-29",
-    "populer": 100,
-    "tur": "d",
-    "boyut": "1,9 GB"
-  },
-  {
-    "slug": "fnaf-1-turkce-yama",
-    "ad": "Five Nights at Freddy's 1",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Türkçe çeviri ve dublaj.",
-    "kapsam": [
-      "Türkçe altyazı ve menüler",
-      "Türkçe dublaj",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-21",
-    "populer": 80,
-    "tur": "d",
-    "boyut": "110 MB"
-  },
-  {
-    "slug": "fnaf-2-turkce-yama",
-    "ad": "Five Nights at Freddy's 2",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Türkçe altyazı ve görsellerin çevirisi.",
-    "kapsam": [
-      "Altyazılar, gazeteler ve ayarlar",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-22",
-    "populer": 50,
-    "tur": "a",
-    "boyut": "112 MB"
-  },
-  {
-    "slug": "fnaf-3-turkce-yama",
-    "ad": "Five Nights at Freddy's 3",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Türkçe dublaj.",
-    "kapsam": [
-      "Türkçe dublaj",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-23",
-    "populer": 50,
-    "tur": "d",
-    "boyut": "69 MB"
-  },
-  {
-    "slug": "fnaf-4-turkce-yama",
-    "ad": "Five Nights at Freddy's 4",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Tam Türkçe çeviri.",
-    "kapsam": [
-      "Menüler ve metinler",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-24",
-    "populer": 55,
-    "tur": "a",
-    "boyut": "66 MB"
-  },
-  {
-    "slug": "fnaf-4-halloween-edition-turkce-yama",
-    "ad": "Five Nights at Freddy's 4: Halloween Edition",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Türkçe çeviri.",
-    "kapsam": [
-      "Menüler ve metinler",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-25",
-    "populer": 40,
-    "tur": "a",
-    "boyut": "577 MB"
-  },
-  {
-    "slug": "fnaf-sister-location-turkce-yama",
-    "ad": "Five Nights at Freddy's: Sister Location",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Tam Türkçe çeviri ve dublaj.",
-    "kapsam": [
-      "Menüler ve metinler",
-      "Türkçe dublaj",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-28",
-    "populer": 70,
-    "tur": "d",
-    "boyut": "303 MB"
-  },
-  {
-    "slug": "fnaf-6-pizzeria-simulator-turkce-yama",
-    "ad": "FNaF 6: Freddy Fazbear's Pizzeria Simulator",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Tam Türkçe çeviri.",
-    "kapsam": [
-      "Menüler ve metinler",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-26",
-    "populer": 60,
-    "tur": "a",
-    "boyut": "166 MB"
-  },
-  {
-    "slug": "fnaf-ultimate-custom-night-turkce-yama",
-    "ad": "Ultimate Custom Night",
-    "platform": "Android",
-    "surum": "Türkçe",
-    "ozet": "Türkçe çeviri ve dublaj.",
-    "kapsam": [
-      "Menüler ve metinler",
-      "Türkçe dublaj",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tarih": "2026-11-27",
-    "populer": 65,
-    "tur": "d",
-    "boyut": "203 MB"
-  },
-  {
-    "slug": "bendy-and-the-ink-machine-turkce-yama",
-    "ad": "Bendy and the Ink Machine",
-    "platform": "Android",
-    "surum": "",
-    "ozet": "Türkçe yama hazırlanıyor.",
-    "kapsam": [
-      "Hazırlık aşamasında",
-      "Çıktığında Telegram kanalında duyurulacak"
-    ],
-    "kurulum": [],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tur": "h",
-    "hazirlaniyor": true,
-    "tarih": "2026-11-30",
-    "populer": 85,
-    "boyut": ""
-  },
-  {
-    "slug": "robbery-bob-1-turkce-yama",
-    "ad": "Robbery Bob 1",
-    "platform": "Android",
-    "surum": "",
-    "boyut": "75 MB",
-    "ozet": "Türkçe yama.",
-    "kapsam": [
-      "Türkçe çeviri",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tur": "a",
-    "tarih": "2026-11-30",
-    "populer": 60
-  },
-  {
-    "slug": "robbery-bob-2-turkce-yama",
-    "ad": "Robbery Bob 2: Double Trouble",
-    "platform": "Android",
-    "surum": "",
-    "boyut": "93 MB",
-    "ozet": "Türkçe yama.",
-    "kapsam": [
-      "Türkçe çeviri",
-      "Krediler: Musab Çeviri"
-    ],
-    "kurulum": [
-      "Telegram'dan APK dosyasını indir.",
-      "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-    ],
-    "notlar": "",
-    "indirme": "",
-    "video": "",
-    "kapak": "",
-    "ekran": [],
-    "tur": "a",
-    "tarih": "2026-11-30",
-    "populer": 60
-  }
+ {
+  "slug": "bendy-lone-wolf-turkce-yama",
+  "ad": "Bendy and the Dark Revival: Lone Wolf",
+  "platform": "Android",
+  "surum": "v5",
+  "ozet": "Menüler, seçenekler, öğreticiler, başarımlar, ses kayıtları, krediler ve 11 ara sahne Türkçe.",
+  "kapsam": [
+   "Tüm menüler ve seçenekler",
+   "Öğreticiler, başarımlar ve ses kayıtları",
+   "Krediler (Musab Çeviri eklendi)",
+   "11 ara sahnenin altyazısı videonun içinde Türkçe"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "Türkçe karakter desteği olmayan yazılarda ASCII harfler kullanıldı.",
+  "indirme": "",
+  "video": "",
+  "ekran": [
+   "img/bendy-1.jpg",
+   "img/bendy-2.jpg",
+   "img/bendy-3.jpg"
+  ],
+  "kapak": "img/bendy-kapak.jpg",
+  "tarih": "2026-11-30",
+  "populer": 90,
+  "tur": "a",
+  "boyut": "1,2 GB"
+ },
+ {
+  "slug": "poppy-playtime-chapter-4-turkce-yama",
+  "ad": "Poppy Playtime: Chapter 4",
+  "platform": "Android",
+  "surum": "v5",
+  "ozet": "Türkçe çeviri ve dublaj.",
+  "kapsam": [
+   "Türkçe çeviri ve dublaj",
+   "Krediler: Türkçe Çeviri ve Dublaj: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "tarih": "2026-11-29",
+  "populer": 100,
+  "tur": "d",
+  "boyut": "1,9 GB",
+  "kapak": "img/poppy4-kapak.jpg"
+ },
+ {
+  "slug": "fnaf-1-turkce-yama",
+  "ad": "Five Nights at Freddy's 1",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Türkçe çeviri ve dublaj.",
+  "kapsam": [
+   "Türkçe altyazı ve menüler",
+   "Türkçe dublaj",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/fnaf1-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-21",
+  "populer": 80,
+  "tur": "d",
+  "boyut": "110 MB"
+ },
+ {
+  "slug": "fnaf-2-turkce-yama",
+  "ad": "Five Nights at Freddy's 2",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Türkçe altyazı ve görsellerin çevirisi.",
+  "kapsam": [
+   "Altyazılar, gazeteler ve ayarlar",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/fnaf2-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-22",
+  "populer": 50,
+  "tur": "a",
+  "boyut": "112 MB"
+ },
+ {
+  "slug": "fnaf-3-turkce-yama",
+  "ad": "Five Nights at Freddy's 3",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Türkçe dublaj, menüler, gazeteler ve altyazılar.",
+  "kapsam": [
+   "Türkçe dublaj",
+   "Menüler, kamera etiketleri ve gazeteler Türkçe",
+   "Türkçe altyazılar",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/fnaf3-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-23",
+  "populer": 50,
+  "tur": "d",
+  "boyut": "69 MB"
+ },
+ {
+  "slug": "fnaf-4-turkce-yama",
+  "ad": "Five Nights at Freddy's 4",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Tam Türkçe çeviri.",
+  "kapsam": [
+   "Menüler ve metinler",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/fnaf4-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-24",
+  "populer": 55,
+  "tur": "a",
+  "boyut": "66 MB"
+ },
+ {
+  "slug": "fnaf-4-halloween-edition-turkce-yama",
+  "ad": "Five Nights at Freddy's 4: Halloween Edition",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Türkçe çeviri.",
+  "kapsam": [
+   "Menüler ve metinler",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/fnaf4h-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-25",
+  "populer": 40,
+  "tur": "a",
+  "boyut": "577 MB"
+ },
+ {
+  "slug": "fnaf-sister-location-turkce-yama",
+  "ad": "Five Nights at Freddy's: Sister Location",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Tam Türkçe çeviri ve dublaj.",
+  "kapsam": [
+   "Menüler ve metinler",
+   "Türkçe dublaj",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/sl-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-28",
+  "populer": 70,
+  "tur": "d",
+  "boyut": "303 MB"
+ },
+ {
+  "slug": "fnaf-6-pizzeria-simulator-turkce-yama",
+  "ad": "FNaF 6: Freddy Fazbear's Pizzeria Simulator",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Tam Türkçe çeviri.",
+  "kapsam": [
+   "Menüler ve metinler",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/pizzeria-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-26",
+  "populer": 60,
+  "tur": "a",
+  "boyut": "166 MB"
+ },
+ {
+  "slug": "fnaf-ultimate-custom-night-turkce-yama",
+  "ad": "Ultimate Custom Night",
+  "platform": "Android",
+  "surum": "Türkçe",
+  "ozet": "Türkçe çeviri ve dublaj.",
+  "kapsam": [
+   "Menüler ve metinler",
+   "Türkçe dublaj",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/ucn-kapak.jpg",
+  "ekran": [],
+  "tarih": "2026-11-27",
+  "populer": 65,
+  "tur": "d",
+  "boyut": "203 MB"
+ },
+ {
+  "slug": "bendy-and-the-ink-machine-turkce-yama",
+  "ad": "Bendy and the Ink Machine",
+  "platform": "Android",
+  "surum": "",
+  "ozet": "Türkçe yama hazırlanıyor.",
+  "kapsam": [
+   "Hazırlık aşamasında",
+   "Çıktığında Telegram kanalında duyurulacak"
+  ],
+  "kurulum": [],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "",
+  "ekran": [],
+  "tur": "h",
+  "hazirlaniyor": true,
+  "tarih": "2026-11-30",
+  "populer": 85,
+  "boyut": ""
+ },
+ {
+  "slug": "robbery-bob-1-turkce-yama",
+  "ad": "Robbery Bob 1",
+  "platform": "Android",
+  "surum": "",
+  "boyut": "75 MB",
+  "ozet": "Türkçe yama.",
+  "kapsam": [
+   "Türkçe çeviri",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/robbery1-kapak.jpg",
+  "ekran": [],
+  "tur": "a",
+  "tarih": "2026-11-30",
+  "populer": 60
+ },
+ {
+  "slug": "robbery-bob-2-turkce-yama",
+  "ad": "Robbery Bob 2: Double Trouble",
+  "platform": "Android",
+  "surum": "",
+  "boyut": "93 MB",
+  "ozet": "Türkçe yama.",
+  "kapsam": [
+   "Türkçe çeviri",
+   "Krediler: Musab Çeviri"
+  ],
+  "kurulum": [
+   "Telegram'dan APK dosyasını indir.",
+   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
+  ],
+  "notlar": "",
+  "indirme": "",
+  "video": "",
+  "kapak": "img/robbery2-kapak.jpg",
+  "ekran": [],
+  "tur": "a",
+  "tarih": "2026-11-30",
+  "populer": 60
+ }
 ]
