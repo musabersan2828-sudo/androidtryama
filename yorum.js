@@ -52,7 +52,9 @@ var dl=document.getElementById('dl'),dmsg=document.getElementById('dmsg');
 function paintDl(){var ready=me&&st.my_like&&st.my_comment;dl.textContent=ready?'⬇ İndir':'🔒 İndir';dl.className='btn p'+(ready?'':' lock');
 var steps=[(me?'✔':'☐')+' Hesap oluştur',(st.my_comment?'✔':'☐')+' Yorum yaz',(st.my_like?'✔':'☐')+' Beğen'];dmsg.textContent='İndirmek için: '+steps.join('  ·  ')}
 dl.onclick=function(e){e.preventDefault();if(!me){account(init);return}if(!st.my_comment||!st.my_like){dmsg.scrollIntoView({behavior:'smooth',block:'center'});alert(!st.my_comment?'İndirmek için önce aşağıya bir yorum yaz.':'İndirmek için önce oyunu beğen.');return}
-dl.textContent='Bekle...';rpc('get_download',{p_token:me.t,p_slug:slug}).then(function(r){paintDl();window.open(r.url,'_blank','noopener')}).catch(function(e){paintDl();alert(e.message)})};
+dl.textContent='Bekle...';rpc('get_download',{p_token:me.t,p_slug:slug}).then(function(r){paintDl();var vs=[];try{vs=JSON.parse(dl.dataset.v||'[]')}catch(x){}
+if(r.url2){var b=modal();b.appendChild(el('h3',null,'Sürüm seç'));[r.url,r.url2].forEach(function(u,i){var p=(vs[i]||('Sürüm '+(i+1))).split(' · ');var a=el('a','btn p',p[0]);a.href=u;a.target='_blank';a.rel='noopener';a.style.display='block';a.style.margin='10px 0 2px';b.appendChild(a);if(p[1])b.appendChild(el('p','mut',p[1]))});return}
+var w=window.open(r.url,'_blank','noopener');if(!w)location.href=r.url}).catch(function(e){paintDl();alert(e.message)})};
 function stats(){return rpc('get_stats',{p_slug:slug,p_token:me?me.t:null}).then(function(s){st=s;lk.textContent='❤ '+(st.my_like?'Beğendin':'Beğen')+' · '+st.likes;lk.className='btn'+(st.my_like?' on':'');cc.textContent='Yorumlar ('+st.comments+')';paintDl()})}
 var box=el('div','yk');var lk=el('button','btn','❤ Beğen');var cc=el('h2','s','Yorumlar');
 lk.onclick=function(){if(!me){account(init);return}rpc('toggle_like',{p_token:me.t,p_slug:slug}).then(function(){return stats()}).catch(function(e){alert(e.message)})};

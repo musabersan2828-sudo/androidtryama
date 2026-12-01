@@ -113,7 +113,7 @@ urls = ['/']
 for g in G:
     path = f'/oyun/{g["slug"]}.html'; urls.append(path)
     link_ = g['indirme'] or S['telegram']
-    dl = ('<span class="btn p off">Hazırlanıyor, yakında</span>' if g.get('hazirlaniyor') else '<a class="btn p lock" id="dl" href="#" rel="noopener">🔒 İndir</a>')
+    dl = ('<span class="btn p off">Hazırlanıyor, yakında</span>' if g.get('hazirlaniyor') else '<a class="btn p lock" id="dl" href="#" rel="noopener"' + (' data-v="' + e(json.dumps([x['ad'] + ' · ' + x['not'] for x in g['surumler']], ensure_ascii=False)) + '"' if g.get('surumler') else '') + '>🔒 İndir</a>')
     shots = ''.join(f'<img src="{e(img(u,1))}" alt="{e(g["ad"])} Türkçe yama ekran görüntüsü" loading="lazy">' for u in g.get('ekran', []))
     shots = f'<div class="shots">{shots}</div>' if shots else ''
     vid = f'<div class="vid"><iframe src="{e(g["video"])}" title="{e(g["ad"])} Türkçe yama tanıtımı" allowfullscreen loading="lazy"></iframe></div>' if g['video'] else ''

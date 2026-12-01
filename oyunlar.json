@@ -275,25 +275,35 @@
   "slug": "robbery-bob-1-turkce-yama",
   "ad": "Robbery Bob 1",
   "platform": "Android",
-  "surum": "",
+  "surum": "1.10 / 1.37.12",
   "boyut": "75 MB",
-  "ozet": "Türkçe yama.",
+  "ozet": "Türkçe yama. İki sürüm: tüm bölümleri açık eski sürüm ve güncel ücretsiz sürüm.",
   "kapsam": [
    "Türkçe çeviri",
    "Krediler: Musab Çeviri"
   ],
   "kurulum": [
-   "Telegram'dan APK dosyasını indir.",
+   "İndir butonuna bas ve sürümü seç.",
    "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
   ],
-  "notlar": "",
+  "notlar": "Oynanış ve bölümler iki sürümde de aynı. Yeni sürümde sadece menüler değişti ve bazı hatalar düzeltildi. 1.10 sürümü eski 32-bit cihazlar ve Android 4.1 için hazırlandı; güncel Android 14/15/16 telefonlarda çalışmayabilir veya ekran oranı sorunları çıkarabilir. Yeni telefonlarda yeni sürümü (1.37.12) seç.",
   "indirme": "",
   "video": "",
   "kapak": "img/robbery1-kapak.jpg",
   "ekran": [],
   "tur": "a",
   "tarih": "2026-11-30",
-  "populer": 60
+  "populer": 60,
+  "surumler": [
+   {
+    "ad": "Eski sürüm (1.10)",
+    "not": "Tüm bölümler ve yan görevler açık, ücretli bölümler dahil."
+   },
+   {
+    "ad": "Yeni sürüm (1.37.12)",
+    "not": "Sadece ücretsiz bölümler, yani ana hikaye."
+   }
+  ]
  },
  {
   "slug": "robbery-bob-2-turkce-yama",
