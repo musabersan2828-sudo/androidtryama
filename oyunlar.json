@@ -334,7 +334,7 @@
   "ad": "Poppy Playtime: Chapter 3",
   "platform": "Android",
   "surum": "",
-  "ozet": "Türkçe çeviri ve dublaj.",
+  "ozet": "Türkçe çeviri ve dublaj. Hazırlanıyor, yakında.",
   "kapsam": [
    "Türkçe çeviri ve dublaj",
    "Krediler: Türkçe Çeviri ve Dublaj: Musab Çeviri"
@@ -350,6 +350,7 @@
   "populer": 90,
   "tur": "d",
   "boyut": "",
-  "kapak": "img/poppy3-kapak.jpg"
+  "kapak": "img/poppy3-kapak.jpg",
+  "hazirlaniyor": true
  }
 ]
