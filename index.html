@@ -41,5 +41,5 @@ var fl='';document.querySelectorAll('.chip').forEach(function(b){b.onclick=funct
 function run(){var v=q.value.toLowerCase(),k=sel.value,c=[].slice.call(gr.children);
 c.sort(function(a,b){if(k=='n')return a.dataset.n.localeCompare(b.dataset.n,'tr');if(k=='p')return b.dataset.p-a.dataset.p;return b.dataset.d.localeCompare(a.dataset.d)});
 var n=0;c.forEach(function(x){var ok=x.dataset.s.indexOf(v)>-1&&(!fl||x.dataset.t.indexOf(fl)>-1);x.style.display=ok?'':'none';if(ok)n++;gr.appendChild(x)});cnt.textContent=n}
-q.addEventListener('input',run);sel.addEventListener('change',run);run()</script><script src="yorum.js?v=1796140773" defer></script>
+q.addEventListener('input',run);sel.addEventListener('change',run);run()</script><script src="yorum.js?v=1796142220" defer></script>
 </body></html>

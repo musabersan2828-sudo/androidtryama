@@ -136,6 +136,10 @@ body = ('<section class="hero"><h1>Oyun isteği</h1><p>Hangi oyunun Türkçe yam
 open(os.path.join(D, 'istek.html'), 'w', encoding='utf-8').write(page(f'Oyun isteği | {AD}', 'Türkçe yaması yapılmasını istediğin Android oyununu öner, en çok beğenilenler sıraya girer.', '/istek.html', body, 0))
 urls.append('/istek.html')
 
+# panelden eklenen oyunlar için ortak sayfa (içerik yorum.js ile yüklenir)
+body = '<div id="dg"><p class="mut">Yükleniyor...</p></div><p style="margin-top:20px"><a href="./">← Tüm yamalar</a></p>'
+open(os.path.join(D, 'oyun.html'), 'w', encoding='utf-8').write(page(f'Oyun | {AD}', 'Android Türkçe yama', '/oyun.html', body, 0))
+
 if base:
     sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{base}{u}</loc></url>' for u in urls) + '</urlset>'
     open(os.path.join(D, 'sitemap.xml'), 'w').write(sm)

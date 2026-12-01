@@ -34,7 +34,11 @@ window.ykAccount=account;
 /* menu button */
 var mp=document.getElementById('mp');if(mp){var a=document.createElement('a');a.href='#';a.id='hesapBtn';a.textContent=me?'👤 '+me.name:'👤 Hesap oluştur';a.onclick=function(e){e.preventDefault();account()};mp.insertBefore(a,mp.children[1]||null)}
 /* home like counts */
-var gr=document.getElementById('g');if(gr){rpc('get_all_likes').then(function(l){[].forEach.call(gr.children,function(c){var s=(c.getAttribute('href')||'').replace(/^.*\//,'').replace('.html','');if(l[s]){var t=el('span','tag','❤ '+l[s]);c.querySelector('.cb').appendChild(t)}})}).catch(function(){})}
+function imgOk(u){return typeof u=='string'&&u.indexOf('data:image/jpeg;base64,')==0}
+var gr=document.getElementById('g');if(gr){rpc('get_games').then(function(rows){rows.forEach(function(r){var d=r.data||{};var a=el('a','card');a.href='oyun.html?g='+encodeURIComponent(r.slug);a.dataset.slug=r.slug;a.dataset.t=d.tur||'';a.dataset.d=(r.created_at||'').slice(0,10);a.dataset.p='50';a.dataset.n=(d.ad||'').toLowerCase();a.dataset.s=((d.ad||'')+' '+(d.ozet||'')+' '+r.slug.replace(/-/g,' ')).toLowerCase();
+var cv=el('div','cv');cv.setAttribute('role','img');if(imgOk(r.kapak)){cv.style.cssText='height:auto;aspect-ratio:3/4;padding:0;background:url('+r.kapak+') center/cover'}else{cv.style.background='linear-gradient(135deg,#3b2a6b,#a8452e)';cv.textContent=d.ad||''}
+if(d.hazirlaniyor)cv.appendChild(el('span','db hz','HAZIRLANIYOR'));else if((d.tur||'').indexOf('d')>-1)cv.appendChild(el('span','db','TÜRKÇE DUBLAJ'));
+a.appendChild(cv);var cb=el('div','cb');cb.appendChild(el('h2',null,(d.ad||'')+' Türkçe Yama'));cb.appendChild(el('p',null,d.ozet||''));if(d.surum)cb.appendChild(el('span','tag a',d.surum));cb.appendChild(el('span','tag',d.platform||'Android'));if(d.boyut)cb.appendChild(el('span','tag',d.boyut));cb.appendChild(el('span','tag','Musab Çeviri'));a.appendChild(cb);gr.appendChild(a)});if(rows.length&&window.run)window.run()}).catch(function(){}).then(function(){return rpc('get_all_likes')}).then(function(l){[].forEach.call(gr.children,function(c){var s=c.dataset.slug||(c.getAttribute('href')||'').replace(/^.*\//,'').replace('.html','');if(l[s]){var t=el('span','tag','❤ '+l[s]);c.querySelector('.cb').appendChild(t)}})}).catch(function(){})}
 /* oyun isteği */
 var ist=document.getElementById('ist');if(ist){(function(){var f=el('div','yform'),l=el('div','ylist');ist.appendChild(f);ist.appendChild(l);
 function dF(){f.innerHTML='';if(!me){var b=el('button','btn p','İstek göndermek için hesap oluştur');b.onclick=function(){account(iI)};f.appendChild(b);return}
@@ -47,7 +51,20 @@ var k=el('button','btn'+(r.my_like?' on':''),'❤ '+(r.my_like?'Beğendin':'Beğ
 function iI(){load();var h=document.getElementById('hesapBtn');if(h)h.textContent=me?'👤 '+me.name:'👤 Hesap oluştur';dF();dL()}
 iI()})();return}
 /* game page */
-var root=document.getElementById('yk');if(!root)return;var slug=root.dataset.slug,st={likes:0,comments:0,my_like:false,my_comment:false};
+var dg=document.getElementById('dg');
+function renderDyn(dg){var sl=new URLSearchParams(location.search).get('g')||'';return rpc('get_game',{p_slug:sl}).then(function(g){dg.innerHTML='';if(!g){dg.appendChild(el('p','mut','Oyun bulunamadı.'));return false}var d=g.data||{};document.title=d.ad+' Türkçe Yama ('+(d.platform||'Android')+') | Android Türkçe Yama';
+var hero=el('section','hero');hero.appendChild(el('h1',null,d.ad+' Türkçe Yama'));hero.appendChild(el('p',null,d.ozet||''));hero.appendChild(el('span','by','Çeviri: Musab Çeviri · '+(d.platform||'Android')+(d.surum?' · '+d.surum:'')+(d.boyut?' · '+d.boyut:'')));
+if((d.tur||'').indexOf('d')>-1){var bw=el('div');bw.style.marginTop='12px';var bs=el('span','db','TÜRKÇE DUBLAJ');bs.style.cssText='position:static;display:inline-block';bw.appendChild(bs);hero.appendChild(bw)}
+var row=el('div','row');if(d.hazirlaniyor){row.appendChild(el('span','btn p off','Hazırlanıyor, yakında'))}else{var b=el('a','btn p lock','🔒 İndir');b.id='dl';b.href='#';b.rel='noopener';b.dataset.v=JSON.stringify(d.surumler||[]);row.appendChild(b)}
+[].forEach.call(document.querySelectorAll('#mp a[rel=noopener]'),function(x){var c=el('a','btn',x.textContent);c.href=x.href;c.rel='noopener';row.appendChild(c)});hero.appendChild(row);if(!d.hazirlaniyor){var dm=el('div');dm.id='dmsg';hero.appendChild(dm)}dg.appendChild(hero);
+if(d.video&&/^https:\/\/www\.(youtube|youtube-nocookie)\.com\/embed\/[A-Za-z0-9_-]+/.test(d.video)){var vd=el('div','vid');var fr=document.createElement('iframe');fr.src=d.video;fr.title=d.ad+' Türkçe yama tanıtımı';fr.allowFullscreen=true;fr.loading='lazy';vd.appendChild(fr);dg.appendChild(vd)}
+var ek=(g.ekran||[]).filter(imgOk);if(ek.length){var sh=el('div','shots');ek.forEach(function(u){var im=document.createElement('img');im.src=u;im.alt=d.ad+' Türkçe yama ekran görüntüsü';im.loading='lazy';sh.appendChild(im)});dg.appendChild(sh)}
+var pn=el('div','pn');function lst(t,xs,ord){if(!xs||!xs.length)return;pn.appendChild(el('h2','s',t));var u=el(ord?'ol':'ul');xs.forEach(function(x){u.appendChild(el('li',null,x))});pn.appendChild(u)}
+lst('Çeviri kapsamı',d.kapsam);lst('Kurulum',d.kurulum,1);if(d.notlar){pn.appendChild(el('h2','s','Notlar'));pn.appendChild(el('p','mut',d.notlar))}dg.appendChild(pn);
+if(!d.hazirlaniyor){var yk=el('div');yk.id='yk';yk.dataset.slug=g.slug;dg.appendChild(yk)}return true})}
+if(dg){renderDyn(dg).then(function(ok){if(ok)startGame()}).catch(function(){dg.textContent='Yüklenemedi, sayfayı yenile.'});return}
+startGame();
+function startGame(){var root=document.getElementById('yk');if(!root)return;var slug=root.dataset.slug,st={likes:0,comments:0,my_like:false,my_comment:false};
 var dl=document.getElementById('dl'),dmsg=document.getElementById('dmsg');
 function paintDl(){var ready=me&&st.my_like&&st.my_comment;dl.textContent=ready?'⬇ İndir':'🔒 İndir';dl.className='btn p'+(ready?'':' lock');
 var steps=[(me?'✔':'☐')+' Hesap oluştur',(st.my_comment?'✔':'☐')+' Yorum yaz',(st.my_like?'✔':'☐')+' Beğen'];dmsg.textContent='İndirmek için: '+steps.join('  ·  ')}
@@ -66,4 +83,4 @@ var m=el('p','yer');var s=el('button','btn p','Yorumu gönder');s.onclick=functi
 function drawList(){rpc('get_comments',{p_slug:slug,p_limit:50}).then(function(rows){list.innerHTML='';if(!rows.length)list.appendChild(el('p','mut','Henüz yorum yok. İlk yorumu sen yaz!'));rows.forEach(function(c){var d=el('div','yc');d.appendChild(av(c.avatar,c.name,36));var r=el('div','ybody');var h=el('div','yh');h.appendChild(el('b',null,c.name));h.appendChild(el('span','mut',' · '+ago(c.created_at)));r.appendChild(h);r.appendChild(el('div','ytxt',c.body));d.appendChild(r);list.appendChild(d)})}).catch(function(){})}
 box.appendChild(lk);box.appendChild(cc);box.appendChild(form);box.appendChild(list);root.appendChild(box);
 function init(){load();var h=document.getElementById('hesapBtn');if(h)h.textContent=me?'👤 '+me.name:'👤 Hesap oluştur';drawForm();drawList();stats().catch(function(){paintDl()})}
-init()})();
+init()}})();
