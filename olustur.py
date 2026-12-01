@@ -80,7 +80,7 @@ def page(title, desc, path, body, depth, extra=''):
 <style>{CSS}</style></head><body>
 <header><div class="w"><a class="logo" href="{pre or './'}"><img src="{pre}img/bayrak.png" alt="" width="30" height="30"><span>Android <b>Türkçe Yama</b></span></a>{nav}</div><div id="mp">{menu}</div></header>
 <main class="w">{body}</main>
-<footer><div class="w"><div class="fb">Android Türkçe Yama Merkezi</div><div class="fb2">MUSAB ÇEVİRİ</div><div class="fr">© {datetime.date.today().year} · Oyunların tüm hakları sahiplerine aittir.</div></div></footer>{MJS}{extra}<script src="{pre}yorum.js" defer></script>
+<footer><div class="w"><div class="fb">Android Türkçe Yama Merkezi</div><div class="fb2">MUSAB ÇEVİRİ</div><div class="fr">© {datetime.date.today().year} · Oyunların tüm hakları sahiplerine aittir.</div></div></footer>{MJS}{extra}<script src="{pre}yorum.js?v={int(__import__("time").time())}" defer></script>
 </body></html>"""
 
 # ana sayfa
@@ -89,7 +89,7 @@ for g in G:
     cards += (f'<a class="card" data-t="{g.get("tur","")}" data-d="{g.get("tarih","")}" data-p="{g.get("populer",0)}" data-n="{e(g["ad"].lower())}" data-s="{e((g["ad"]+" "+g["ozet"]+" "+g["slug"].replace("-"," ")).lower())}" href="oyun/{g["slug"]}.html">{cover(g)}'
               f'<div class="cb"><h2>{e(g["ad"])} Türkçe Yama</h2><p>{e(g["ozet"])}</p>'
               f'{('<span class="tag a">'+e(g["surum"])+'</span>') if g["surum"] else ''}<span class="tag">{e(g["platform"])}</span>{('<span class="tag">'+e(g["boyut"])+'</span>') if g.get("boyut") else ''}<span class="tag">{e(YAP)}</span></div></a>')
-btns = ''.join(social())
+btns = ''.join(social()) + '<a class="btn p" href="istek.html">🎮 Oyun isteği</a>'
 body = (f'<section class="hero"><h1>{e(AD)}</h1><p>{e(S["slogan"])}</p>'
         f'<span class="by">Çeviri ve dublaj: <b>{e(YAP)}</b></span>'
         f'<div class="row">{btns}</div></section>'
