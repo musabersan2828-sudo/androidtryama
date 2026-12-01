@@ -67,7 +67,7 @@ def page(title, desc, path, body, depth, extra=''):
     canon = f'<link rel="canonical" href="{base}{path}">' if base else ''
     if S.get('google_dogrulama'): canon += '<meta name="google-site-verification" content="' + S['google_dogrulama'] + '">'
     chat = S.get('telegram_sohbet') or S['telegram']
-    items = [('Ana sayfa', pre or './')]
+    items = [('Ana sayfa', pre or './'), ('🎮 Oyun isteği', pre+'istek.html')]
     if chat: items.append(('💬 Yorum yap (Telegram sohbet)', chat))
     for t_, k_ in (('Telegram kanalı','telegram'),('Discord','discord'),('YouTube','youtube'),('TikTok','tiktok'),('Instagram','instagram'),('X','x')):
         if S.get(k_): items.append((t_, S[k_]))
@@ -129,6 +129,12 @@ for g in G:
             +('' if g.get('hazirlaniyor') else f'<div id="yk" data-slug="{g["slug"]}"></div>')+f'<p style="margin-top:20px"><a href="../">← Tüm yamalar</a></p>')
     t = f'{g["ad"]} Türkçe Yama ({g["platform"]}) | {AD}'
     open(os.path.join(D, 'oyun', g['slug'] + '.html'), 'w', encoding='utf-8').write(page(t, f'{g["ad"]} Türkçe yama indir. {g["ozet"]}', path, body, 1))
+
+# oyun isteği sayfası
+body = ('<section class="hero"><h1>Oyun isteği</h1><p>Hangi oyunun Türkçe yaması yapılsın? İste, beğen; en çok beğenilen sıraya girer.</p></section>'
+        '<div id="ist"></div><p style="margin-top:20px"><a href="./">← Tüm yamalar</a></p>')
+open(os.path.join(D, 'istek.html'), 'w', encoding='utf-8').write(page(f'Oyun isteği | {AD}', 'Türkçe yaması yapılmasını istediğin Android oyununu öner, en çok beğenilenler sıraya girer.', '/istek.html', body, 0))
+urls.append('/istek.html')
 
 if base:
     sm = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{base}{u}</loc></url>' for u in urls) + '</urlset>'

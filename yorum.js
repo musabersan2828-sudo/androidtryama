@@ -1,6 +1,6 @@
 (function(){
 var U='https://wswpketgyjcpklgliasm.supabase.co',K='sb_publishable_XlfmTJVyA3iybbjKEMJJAA_RzJS28dC';
-var ERR={isim_uzunluk:'İsim 2-20 karakter olmalı.',isim_gecersiz:'Bu isim kullanılamaz.',isim_dolu:'Bu isim alınmış, başka bir isim dene.',kod_gecersiz:'Kod hatalı.',giris_gerekli:'Önce hesap oluştur.',yorum_uzunluk:'Yorum 5-500 karakter olmalı.',yorum_link:'Yorumda bağlantı olamaz.',yorum_spam:'Yorum geçersiz görünüyor.',cok_hizli:'Çok hızlı yazıyorsun, 30 saniye bekle.',ayni_yorum:'Bu yorumu zaten yazdın.',oyun_yok:'Oyun bulunamadı.',yorum_gerekli:'İndirmek için önce bir yorum yaz.',begeni_gerekli:'İndirmek için önce beğen.',link_yok:'İndirme bağlantısı yakında eklenecek.'};
+var ERR={istek_isim:'Oyun adı 2-60 karakter olmalı.',istek_not:'Not en fazla 300 karakter olabilir.',istek_limit:'Günde en fazla 3 istek gönderebilirsin.',istek_var:'Bu oyun zaten istenmiş, onu beğenebilirsin.',istek_yok:'İstek bulunamadı.',isim_uzunluk:'İsim 2-20 karakter olmalı.',isim_gecersiz:'Bu isim kullanılamaz.',isim_dolu:'Bu isim alınmış, başka bir isim dene.',kod_gecersiz:'Kod hatalı.',giris_gerekli:'Önce hesap oluştur.',yorum_uzunluk:'Yorum 5-500 karakter olmalı.',yorum_link:'Yorumda bağlantı olamaz.',yorum_spam:'Yorum geçersiz görünüyor.',cok_hizli:'Çok hızlı yazıyorsun, 30 saniye bekle.',ayni_yorum:'Bu yorumu zaten yazdın.',oyun_yok:'Oyun bulunamadı.',yorum_gerekli:'İndirmek için önce bir yorum yaz.',begeni_gerekli:'İndirmek için önce beğen.',link_yok:'İndirme bağlantısı yakında eklenecek.'};
 function rpc(fn,args){return fetch(U+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'apikey':K,'Authorization':'Bearer '+K,'Content-Type':'application/json'},body:JSON.stringify(args||{})}).then(function(r){return r.json().then(function(j){if(!r.ok){var m=(j&&j.message)||'';throw new Error(ERR[m]||'Bir hata oldu, tekrar dene.')}return j})})}
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){}return null}
 var me=null;function load(){var t=ls('yk_t');if(t){me={t:t,name:ls('yk_n')||'',avatar:ls('yk_a')||''}}}load();
@@ -35,6 +35,17 @@ window.ykAccount=account;
 var mp=document.getElementById('mp');if(mp){var a=document.createElement('a');a.href='#';a.id='hesapBtn';a.textContent=me?'👤 '+me.name:'👤 Hesap oluştur';a.onclick=function(e){e.preventDefault();account()};mp.insertBefore(a,mp.children[1]||null)}
 /* home like counts */
 var gr=document.getElementById('g');if(gr){rpc('get_all_likes').then(function(l){[].forEach.call(gr.children,function(c){var s=(c.getAttribute('href')||'').replace(/^.*\//,'').replace('.html','');if(l[s]){var t=el('span','tag','❤ '+l[s]);c.querySelector('.cb').appendChild(t)}})}).catch(function(){})}
+/* oyun isteği */
+var ist=document.getElementById('ist');if(ist){(function(){var f=el('div','yform'),l=el('div','ylist');ist.appendChild(f);ist.appendChild(l);
+function dF(){f.innerHTML='';if(!me){var b=el('button','btn p','İstek göndermek için hesap oluştur');b.onclick=function(){account(iI)};f.appendChild(b);return}
+var n=el('input','yi');n.placeholder='Oyunun adı (örnek: Granny)';n.maxLength=60;var t=document.createElement('textarea');t.className='yi';t.rows=2;t.maxLength=300;t.placeholder='Not (isteğe bağlı): sürüm, neden istiyorsun...';
+var m=el('p','yer');var s=el('button','btn p','İsteği gönder');s.onclick=function(){m.textContent='';s.disabled=true;rpc('post_request',{p_token:me.t,p_name:n.value,p_note:t.value}).then(function(){n.value='';t.value='';s.disabled=false;iI()}).catch(function(e){m.textContent=e.message;s.disabled=false})};
+f.appendChild(n);f.appendChild(t);f.appendChild(m);f.appendChild(s)}
+function dL(){rpc('get_requests',{p_token:me?me.t:null}).then(function(rows){l.innerHTML='';if(!rows.length)l.appendChild(el('p','mut','Henüz istek yok. İlk isteği sen gönder!'));
+rows.forEach(function(r,i){var d=el('div','yc');d.appendChild(av(r.avatar,r.name,36));var b=el('div','ybody');var h=el('div','yh');h.appendChild(el('b',null,(i+1)+'. '+r.game_name));h.appendChild(el('span','mut',' · '+r.name+' · '+ago(r.created_at)));b.appendChild(h);if(r.note)b.appendChild(el('div',null,r.note));
+var k=el('button','btn'+(r.my_like?' on':''),'❤ '+(r.my_like?'Beğendin':'Beğen')+' · '+r.likes);k.onclick=function(){if(!me){account(iI);return}rpc('toggle_request_like',{p_token:me.t,p_id:r.id}).then(dL).catch(function(e){alert(e.message)})};b.appendChild(k);d.appendChild(b);l.appendChild(d)})}).catch(function(){})}
+function iI(){load();var h=document.getElementById('hesapBtn');if(h)h.textContent=me?'👤 '+me.name:'👤 Hesap oluştur';dF();dL()}
+iI()})();return}
 /* game page */
 var root=document.getElementById('yk');if(!root)return;var slug=root.dataset.slug,st={likes:0,comments:0,my_like:false,my_comment:false};
 var dl=document.getElementById('dl'),dmsg=document.getElementById('dmsg');
