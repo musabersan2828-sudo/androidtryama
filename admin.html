@@ -6,7 +6,14 @@
 var U='https://wswpketgyjcpklgliasm.supabase.co',K='sb_publishable_XlfmTJVyA3iybbjKEMJJAA_RzJS28dC',code='',D=null,tab='yorum';
 function rpc(f,a){return fetch(U+'/rest/v1/rpc/'+f,{method:'POST',headers:{apikey:K,'Content-Type':'application/json'},body:JSON.stringify(a)}).then(function(r){return r.json().then(function(j){if(!r.ok)throw new Error(j.message||'hata');return j})})}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function load(){return Promise.all([rpc('admin_overview',{p:code}),rpc('admin_games',{p:code})]).then(function(r){D=r[0];D.games=r[1];draw()})}
+function loadRaw(){return Promise.all([rpc('admin_overview',{p:code}),rpc('admin_games',{p:code})]).then(function(r){D=r[0];D.games=r[1]})}
+var synced=false;
+function sync(){if(synced)return Promise.resolve(false);synced=true;
+return fetch('oyunlar.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(list){var have={};(D.games||[]).forEach(function(g){have[g.slug]=1});
+var miss=list.filter(function(x){return x.slug&&!have[x.slug]});if(!miss.length)return false;
+return Promise.all(miss.map(function(x){var d=Object.assign({},x),link=d.indirme||'';delete d.slug;delete d.kapak;delete d.ekran;delete d.indirme;d.statik=true;d.surumler=d.surumler||[];d.hazirlaniyor=!!d.hazirlaniyor;
+return rpc('admin_save_game',{p:code,p_slug:x.slug,p_data:d,p_kapak:x.kapak||'',p_ekran:x.ekran||[]}).then(function(){return link?rpc('admin_set_link',{p:code,p_slug:x.slug,p_url:link,p_url2:''}):0})})).then(function(){return true})}).catch(function(){return false})}
+function load(){return loadRaw().then(sync).then(function(ch){return ch?loadRaw():0}).then(draw)}
 function login(c){code=c;load().then(function(){try{localStorage.setItem('adm',c)}catch(e){}document.getElementById('login').style.display='none';document.getElementById('app').style.display=''}).catch(function(){document.getElementById('msg').textContent='Kod hatalı.';try{localStorage.removeItem('adm')}catch(e){}})}
 document.getElementById('go').onclick=function(){login(document.getElementById('code').value.trim())};
 document.getElementById('out').onclick=function(){try{localStorage.removeItem('adm')}catch(e){}location.reload()};
