@@ -328,29 +328,5 @@
   "tur": "a",
   "tarih": "2026-11-30",
   "populer": 60
- },
- {
-  "slug": "poppy-playtime-chapter-3-turkce-yama",
-  "ad": "Poppy Playtime: Chapter 3",
-  "platform": "Android",
-  "surum": "",
-  "ozet": "Türkçe çeviri ve dublaj. Hazırlanıyor, yakında.",
-  "kapsam": [
-   "Türkçe çeviri ve dublaj",
-   "Krediler: Türkçe Çeviri ve Dublaj: Musab Çeviri"
-  ],
-  "kurulum": [
-   "İndir butonuna bas ve APK dosyasını indir.",
-   "Oyunun eski sürümü yüklüyse önce sil, sonra APK'yı kur."
-  ],
-  "notlar": "",
-  "indirme": "",
-  "video": "",
-  "tarih": "2026-12-01",
-  "populer": 90,
-  "tur": "d",
-  "boyut": "",
-  "kapak": "img/poppy3-kapak.jpg",
-  "hazirlaniyor": true
  }
 ]
